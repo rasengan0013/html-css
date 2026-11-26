@@ -42,3 +42,14 @@ Completed assignments:
 - Task 10: 2 p
 
 **Total 11p**
+
+### JS module 5: AJAX
+
+Completed assignments:
+
+- Task 1: 2 p
+- Task 2: 3 p
+- Task 5: 2 p
+- Task 6: 4 p
+
+**Total 11p**
